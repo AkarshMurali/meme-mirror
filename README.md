@@ -2,7 +2,7 @@
 
 > Make a face. Get a meme.
 
-An AI-powered web app that detects your facial expressions and hand gestures in real-time, then displays a matching meme. Built with vanilla JavaScript and Google's MediaPipe.
+A web app that detects your facial expressions and hand gestures in real-time, then displays a matching meme. Built with vanilla JavaScript and Google's MediaPipe.
 
 ## ✨ Features
 
